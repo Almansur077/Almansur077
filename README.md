@@ -41,9 +41,9 @@ I build practical tools on top of AI and data: things real people use every day,
 
 ### 🛠️ Tech
 
-**Languages:** Python · TypeScript · JavaScript · Java · SQL
-**AI / data:** LLM APIs · tool use and agents · prompt design · scikit-learn · pandas · NumPy · matplotlib
-**Web:** React · Vite · Supabase (PostgreSQL, RLS) · HTML/CSS · PWA
+**Languages:** Python · TypeScript · JavaScript · Java · SQL<br>
+**AI / data:** LLM APIs · tool use and agents · prompt design · scikit-learn · pandas · NumPy · matplotlib<br>
+**Web:** React · Vite · Supabase (PostgreSQL, RLS) · HTML/CSS · PWA<br>
 **Tools:** Git · GitHub Actions · Netlify · GitHub Pages · Google Sheets automation
 
 ### 📫 Contact
